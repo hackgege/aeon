@@ -1,0 +1,9 @@
+{
+  "latestVersionName": "3.485",
+  "latestVersionCode": 754,
+  "forceUpdate": false,
+  "changelog": "1. 配置页新增「版本配置」，可单独指定升级 JSON 地址\n2. 修复若干已知问题",
+  "ossUrl": "https://your-domain.com/aeonplay-3.484.apk",
+  "ossMd5": "把 APK 的 md5 填在这里（md5sum 命令输出）",
+  "downloadUrl": "https://your-domain.com/aeonplay-3.484.apk"
+}
